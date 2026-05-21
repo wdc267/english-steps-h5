@@ -901,49 +901,192 @@ button:active {
 
 @media (max-width: 520px) {
   .app-shell {
-    padding: 12px 12px 22px;
+    padding: 10px 12px 18px;
   }
 
   .top-panel,
   .word-card {
-    border-radius: 22px;
+    border-radius: 20px;
+  }
+
+  .top-panel {
+    padding: 12px;
+  }
+
+  .brand {
+    gap: 10px;
+  }
+
+  .brand-mark {
+    width: 48px;
+    height: 48px;
+    border-radius: 15px;
+    font-size: 15px;
+  }
+
+  .eyebrow,
+  .section-label,
+  .stat-card span,
+  .progress-copy span,
+  .word-count,
+  .list-title strong {
+    font-size: 12px;
   }
 
   h1 {
-    font-size: 20px;
+    font-size: 19px;
   }
 
   .stats-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 11px;
   }
 
   .stat-card {
-    min-height: 66px;
-    padding: 10px 8px;
+    min-height: 54px;
+    padding: 8px;
+    border-radius: 14px;
   }
 
   .stat-card strong {
-    font-size: 22px;
+    margin-top: 5px;
+    font-size: 21px;
+  }
+
+  .progress-card {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-radius: 15px;
+  }
+
+  .progress-copy strong {
+    font-size: 16px;
+  }
+
+  .progress-track {
+    height: 10px;
+    margin-top: 8px;
   }
 
   .lesson-bar {
     align-items: flex-start;
+    gap: 10px;
+    margin: 14px 0 8px;
   }
 
   .lesson-bar h2 {
     font-size: 17px;
   }
 
+  .ghost-button {
+    min-height: 38px;
+    padding: 0 12px;
+    font-size: 14px;
+  }
+
+  .word-stage {
+    padding: 6px 0 10px;
+  }
+
+  .cloud.one,
+  .cloud.two {
+    display: none;
+  }
+
+  .word-count {
+    margin-bottom: 6px;
+    padding: 4px 10px;
+  }
+
+  .word-card {
+    padding: 14px;
+  }
+
+  .speech-tag {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .round-button {
+    width: 42px;
+    height: 42px;
+  }
+
   .word-card h3 {
-    font-size: 44px;
+    margin-top: 16px;
+    font-size: 40px;
+  }
+
+  .pronunciation {
+    min-height: 24px;
+    margin-top: 8px;
+    font-size: 16px;
+  }
+
+  .answer-box {
+    min-height: 56px;
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 16px;
+    font-size: 15px;
   }
 
   .actions {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .secondary-button,
+  .primary-button,
+  .dictation-button {
+    min-height: 42px;
+    border-radius: 14px;
+    font-size: 15px;
+  }
+
+  .primary-button {
+    order: -1;
+    grid-column: 1 / -1;
+  }
+
+  .dictation-button {
+    margin-top: 10px;
+  }
+
+  .word-list {
+    margin-top: 0;
+  }
+
+  .list-title {
+    margin-bottom: 8px;
   }
 
   .word-chips {
-    grid-template-columns: 1fr;
+    display: flex;
+    gap: 8px;
+    margin: 0 -12px;
+    padding: 0 12px 2px;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+  }
+
+  .word-chip {
+    flex: 0 0 42%;
+    min-height: 48px;
+    padding: 8px 10px;
+    border-radius: 14px;
+    scroll-snap-align: start;
+  }
+
+  .word-chip span {
+    font-size: 15px;
+  }
+
+  .word-chip small {
+    margin-top: 2px;
+    font-size: 12px;
   }
 
   .lesson-list button {
