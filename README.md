@@ -9,6 +9,7 @@
 - 朗读单词与浏览器语音回退
 - 听写模式自动循环播放
 - 本地进度保存（`localStorage`）
+
 ![alt text](image.png)
 ## 技术栈
 
