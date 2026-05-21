@@ -1,0 +1,152 @@
+[
+  {
+    "chapter": "Lesson 1",
+    "chapterName": "Excuse me! 对不起！",
+    "words": [
+      {
+        "word": "excuse",
+        "pronunciation": "[ɪkˈskjuːz]",
+        "partOfSpeech": "v.",
+        "meaning": "原谅"
+      },
+      {
+        "word": "me",
+        "pronunciation": "[miː]",
+        "partOfSpeech": "pron.",
+        "meaning": "我（宾格）"
+      },
+      {
+        "word": "yes",
+        "pronunciation": "[jes]",
+        "partOfSpeech": "adv.",
+        "meaning": "是的"
+      },
+      {
+        "word": "is",
+        "pronunciation": "[ɪz]",
+        "partOfSpeech": "v.",
+        "meaning": "be 动词现在时第三人称单数"
+      },
+      {
+        "word": "this",
+        "pronunciation": "[ðɪs]",
+        "partOfSpeech": "pron.",
+        "meaning": "这"
+      },
+      {
+        "word": "your",
+        "pronunciation": "[jɔː(r)]",
+        "partOfSpeech": "possessive adjective",
+        "meaning": "你的，你们的"
+      },
+      {
+        "word": "handbag",
+        "pronunciation": "[ˈhændbæɡ]",
+        "partOfSpeech": "n.",
+        "meaning": "（女用）手提包"
+      },
+      {
+        "word": "pardon",
+        "pronunciation": "[ˈpɑːd(ə)n]",
+        "partOfSpeech": "int.",
+        "meaning": "原谅，请再说一遍"
+      },
+      {
+        "word": "it",
+        "pronunciation": "[ɪt]",
+        "partOfSpeech": "pron.",
+        "meaning": "它"
+      },
+      {
+        "word": "thank",
+        "pronunciation": "[θæŋk]",
+        "partOfSpeech": "v.",
+        "meaning": "感谢"
+      },
+      {
+        "word": "you",
+        "pronunciation": "[juː]",
+        "partOfSpeech": "pron.",
+        "meaning": "你，你们"
+      },
+      {
+        "word": "very",
+        "pronunciation": "[ˈveri]",
+        "partOfSpeech": "adv.",
+        "meaning": "非常地"
+      },
+      {
+        "word": "much",
+        "pronunciation": "[mʌtʃ]",
+        "partOfSpeech": "adv.",
+        "meaning": "多地"
+      }
+    ]
+  },
+  {
+    "chapter": "Lesson 2",
+    "chapterName": "Is this your...? 这是你的……吗？",
+    "words": [
+      {
+        "word": "pen",
+        "pronunciation": "[pen]",
+        "partOfSpeech": "n.",
+        "meaning": "钢笔"
+      },
+      {
+        "word": "pencil",
+        "pronunciation": "[ˈpens(ə)l]",
+        "partOfSpeech": "n.",
+        "meaning": "铅笔"
+      },
+      {
+        "word": "book",
+        "pronunciation": "[bʊk]",
+        "partOfSpeech": "n.",
+        "meaning": "书"
+      },
+      {
+        "word": "watch",
+        "pronunciation": "[wɒtʃ]",
+        "partOfSpeech": "n.",
+        "meaning": "手表"
+      },
+      {
+        "word": "coat",
+        "pronunciation": "[kəʊt]",
+        "partOfSpeech": "n.",
+        "meaning": "上衣，外套"
+      },
+      {
+        "word": "dress",
+        "pronunciation": "[dres]",
+        "partOfSpeech": "n.",
+        "meaning": "连衣裙"
+      },
+      {
+        "word": "skirt",
+        "pronunciation": "[skɜːt]",
+        "partOfSpeech": "n.",
+        "meaning": "裙子"
+      },
+      {
+        "word": "shirt",
+        "pronunciation": "[ʃɜːt]",
+        "partOfSpeech": "n.",
+        "meaning": "衬衣"
+      },
+      {
+        "word": "car",
+        "pronunciation": "[kɑː(r)]",
+        "partOfSpeech": "n.",
+        "meaning": "小汽车"
+      },
+      {
+        "word": "house",
+        "pronunciation": "[haʊs]",
+        "partOfSpeech": "n.",
+        "meaning": "房子"
+      }
+    ]
+  }
+]
